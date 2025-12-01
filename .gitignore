@@ -24,3 +24,20 @@ build
 !.yarn/versions
 
 .medusa
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+pdf-tools/venv/
+pdf-tools/*.pyc
+
+# IDE
+*.swp
+*.swo
+.vscode/settings.json
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*

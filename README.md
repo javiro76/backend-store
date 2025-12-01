@@ -1,62 +1,263 @@
-<p align="center">
-  <a href="https://www.medusajs.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://user-images.githubusercontent.com/59018053/229103275-b5e482bb-4601-46e6-8142-244f531cebdb.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://user-images.githubusercontent.com/59018053/229103726-e5b529a3-9b3f-4970-8a1f-c6af37f087bf.svg">
-    <img alt="Medusa logo" src="https://user-images.githubusercontent.com/59018053/229103726-e5b529a3-9b3f-4970-8a1f-c6af37f087bf.svg">
-    </picture>
-  </a>
-</p>
-<h1 align="center">
-  Medusa
-</h1>
+# 🛍️ Sublime Accesorios - E-commerce Backend
 
-<h4 align="center">
-  <a href="https://docs.medusajs.com">Documentation</a> |
-  <a href="https://www.medusajs.com">Website</a>
-</h4>
+Backend de e-commerce construido con **Medusa v2.11** para la tienda de accesorios y joyería Sublime Accesorios.
 
-<p align="center">
-  Building blocks for digital commerce
-</p>
-<p align="center">
-  <a href="https://github.com/medusajs/medusa/blob/master/CONTRIBUTING.md">
-    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat" alt="PRs welcome!" />
-  </a>
-    <a href="https://www.producthunt.com/posts/medusa"><img src="https://img.shields.io/badge/Product%20Hunt-%231%20Product%20of%20the%20Day-%23DA552E" alt="Product Hunt"></a>
-  <a href="https://discord.gg/xpCwq3Kfn8">
-    <img src="https://img.shields.io/badge/chat-on%20discord-7289DA.svg" alt="Discord Chat" />
-  </a>
-  <a href="https://twitter.com/intent/follow?screen_name=medusajs">
-    <img src="https://img.shields.io/twitter/follow/medusajs.svg?label=Follow%20@medusajs" alt="Follow @medusajs" />
-  </a>
-</p>
+## 📋 Tabla de Contenidos
 
-## Compatibility
+- [Requisitos](#-requisitos)
+- [Instalación](#-instalación)
+- [Configuración](#-configuración)
+- [Ejecución](#-ejecución)
+- [Scripts Disponibles](#-scripts-disponibles)
+- [Estructura del Proyecto](#-estructura-del-proyecto)
+- [API Endpoints](#-api-endpoints)
+- [Herramientas PDF](#-herramientas-pdf)
 
-This starter is compatible with versions >= 2 of `@medusajs/medusa`. 
+## 🔧 Requisitos
 
-## Getting Started
+- **Node.js** >= 20
+- **Yarn** 4.6.0 (incluido via packageManager)
+- **Docker** y **Docker Compose** (para PostgreSQL)
+- **Git**
 
-Visit the [Quickstart Guide](https://docs.medusajs.com/learn/installation) to set up a server.
+## 🚀 Instalación
 
-Visit the [Docs](https://docs.medusajs.com/learn/installation#get-started) to learn more about our system requirements.
+### 1. Clonar el repositorio
 
-## What is Medusa
+```bash
+git clone https://github.com/tu-usuario/my-medusa-store.git
+cd my-medusa-store
+```
 
-Medusa is a set of commerce modules and tools that allow you to build rich, reliable, and performant commerce applications without reinventing core commerce logic. The modules can be customized and used to build advanced ecommerce stores, marketplaces, or any product that needs foundational commerce primitives. All modules are open-source and freely available on npm.
+### 2. Instalar dependencias
 
-Learn more about [Medusa’s architecture](https://docs.medusajs.com/learn/introduction/architecture) and [commerce modules](https://docs.medusajs.com/learn/fundamentals/modules/commerce-modules) in the Docs.
+```bash
+yarn install
+```
 
-## Community & Contributions
+### 3. Configurar variables de entorno
 
-The community and core team are available in [GitHub Discussions](https://github.com/medusajs/medusa/discussions), where you can ask for support, discuss roadmap, and share ideas.
+Copia el archivo de plantilla y configura las variables:
 
-Join our [Discord server](https://discord.com/invite/medusajs) to meet other community members.
+```bash
+cp .env.template .env
+```
 
-## Other channels
+Edita el archivo `.env` con los siguientes valores:
 
-- [GitHub Issues](https://github.com/medusajs/medusa/issues)
-- [Twitter](https://twitter.com/medusajs)
-- [LinkedIn](https://www.linkedin.com/company/medusajs)
-- [Medusa Blog](https://medusajs.com/blog/)
+```env
+# Base de datos PostgreSQL
+DATABASE_URL=postgres://postgres:postgres123@localhost:5432/medusa-my-medusa-store
+
+# CORS (ajusta según tu frontend)
+STORE_CORS=http://localhost:8000,http://localhost:3000
+ADMIN_CORS=http://localhost:5173,http://localhost:9000
+AUTH_CORS=http://localhost:5173,http://localhost:9000
+
+# Secretos (cambia en producción)
+JWT_SECRET=supersecret
+COOKIE_SECRET=supersecret
+
+# Redis (opcional)
+REDIS_URL=redis://localhost:6379
+```
+
+### 4. Iniciar la base de datos
+
+```bash
+docker-compose up -d
+```
+
+Esto levanta un contenedor de PostgreSQL en el puerto 5432.
+
+### 5. Ejecutar migraciones y seed
+
+```bash
+# Construir el proyecto
+yarn build
+
+# Ejecutar migraciones de base de datos
+npx medusa db:migrate
+
+# Sembrar datos iniciales (usuario admin + productos)
+yarn seed
+```
+
+## ⚙️ Configuración
+
+### Base de Datos (docker-compose.yml)
+
+```yaml
+PostgreSQL 15 Alpine
+├── Puerto: 5432
+├── Base de datos: medusa-my-medusa-store
+├── Usuario: postgres
+└── Contraseña: postgres123
+```
+
+### Usuario Admin por defecto
+
+```
+Email: admin@medusa-test.com
+Password: supersecret
+```
+
+## 🏃 Ejecución
+
+### Desarrollo
+
+```bash
+yarn dev
+```
+
+El servidor estará disponible en:
+
+- **API**: http://localhost:9000
+- **Admin**: http://localhost:9000/app
+
+### Producción
+
+```bash
+yarn build
+yarn start
+```
+
+## 📜 Scripts Disponibles
+
+| Comando                                         | Descripción                                          |
+| ----------------------------------------------- | ---------------------------------------------------- |
+| `yarn dev`                                      | Inicia el servidor en modo desarrollo con hot-reload |
+| `yarn build`                                    | Compila el proyecto para producción                  |
+| `yarn start`                                    | Inicia el servidor en modo producción                |
+| `yarn seed`                                     | Ejecuta el seed principal con productos y categorías |
+| `npx medusa db:migrate`                         | Ejecuta las migraciones de base de datos             |
+| `npx medusa user -e admin@test.com -p password` | Crea un usuario admin                                |
+
+### Scripts de Productos
+
+```bash
+# Sembrar solo productos
+npx medusa exec src/scripts/seed-products-only.ts
+
+# Sembrar productos con categorías
+npx medusa exec src/scripts/seed-products-with-categories.ts
+
+# Agregar imágenes a productos existentes
+npx medusa exec src/scripts/add-product-images.ts
+
+# Eliminar imágenes duplicadas
+npx medusa exec src/scripts/remove-duplicate-images.ts
+
+# Actualizar materiales de productos
+npx medusa exec src/scripts/update-product-materials.ts
+```
+
+## 📁 Estructura del Proyecto
+
+```
+my-medusa-store/
+├── src/
+│   ├── admin/           # Extensiones del panel admin
+│   ├── api/             # Endpoints personalizados
+│   │   ├── admin/       # Rutas admin
+│   │   └── store/       # Rutas storefront
+│   ├── jobs/            # Trabajos en segundo plano
+│   ├── modules/         # Módulos personalizados
+│   ├── scripts/         # Scripts de seed y utilidades
+│   ├── subscribers/     # Event subscribers
+│   └── workflows/       # Workflows personalizados
+├── static/
+│   └── product-images/  # Imágenes de productos
+├── pdf-tools/           # Herramientas de extracción de PDF
+├── integration-tests/   # Tests de integración
+├── docker-compose.yml   # Configuración de Docker
+├── medusa-config.ts     # Configuración de Medusa
+└── package.json
+```
+
+## 🌐 API Endpoints
+
+### Store API (Puerto 9000)
+
+| Método | Endpoint                  | Descripción            |
+| ------ | ------------------------- | ---------------------- |
+| GET    | `/store/products`         | Lista de productos     |
+| GET    | `/store/products/:handle` | Detalle de producto    |
+| GET    | `/store/collections`      | Colecciones            |
+| GET    | `/store/categories`       | Categorías             |
+| POST   | `/store/carts`            | Crear carrito          |
+| GET    | `/store/custom`           | Endpoint personalizado |
+
+### Admin API (Puerto 9000)
+
+| Método | Endpoint           | Descripción                  |
+| ------ | ------------------ | ---------------------------- |
+| GET    | `/admin/products`  | Gestión de productos         |
+| GET    | `/admin/orders`    | Gestión de pedidos           |
+| GET    | `/admin/customers` | Gestión de clientes          |
+| GET    | `/admin/custom`    | Endpoint admin personalizado |
+
+## 🛠️ Herramientas PDF
+
+La carpeta `pdf-tools/` contiene scripts Python para extraer productos desde catálogos PDF:
+
+```
+pdf-tools/
+├── extract_pdf_v2.py              # Extrae productos del PDF
+├── limpiar_json.py                # Limpia duplicados
+├── agregar_imagenes_adicionales.py # Agrega imágenes extras
+├── generar_products_data.py       # Genera archivo TypeScript
+├── productos_extraidos_v2.json    # Datos extraídos
+└── productos_medusa_v2.json       # Datos para Medusa
+```
+
+### Uso
+
+```bash
+cd pdf-tools
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+# o: .\venv\Scripts\activate  # Windows
+
+pip install pymupdf
+python extract_pdf_v2.py
+```
+
+## 🖼️ Imágenes de Productos
+
+Las imágenes se sirven desde `static/product-images/` y están disponibles en:
+
+```
+http://localhost:9000/static/product-images/{nombre_imagen}.jpeg
+```
+
+## 🧪 Testing
+
+```bash
+# Tests unitarios
+yarn test:unit
+
+# Tests de integración HTTP
+yarn test:integration:http
+
+# Tests de integración de módulos
+yarn test:integration:modules
+```
+
+## 📦 Tecnologías
+
+- **Medusa v2.11** - Framework de e-commerce
+- **PostgreSQL 15** - Base de datos
+- **TypeScript 5.6** - Lenguaje
+- **Docker** - Contenedorización
+- **Yarn 4** - Gestor de paquetes
+
+## 🔗 Enlaces Útiles
+
+- [Documentación de Medusa](https://docs.medusajs.com)
+- [Medusa GitHub](https://github.com/medusajs/medusa)
+- [Discord de Medusa](https://discord.com/invite/medusajs)
+
+## 📄 Licencia
+
+MIT
