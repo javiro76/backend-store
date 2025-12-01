@@ -1,9 +1,31 @@
-[
+// Auto-generated file from PDF extraction
+// Timestamp: 2025-11-29T13:56:02.452838
+// Total products: 434
+// Categories: ['ANILLOS', 'ARETES', 'CADENITAS', 'COLLARES', 'EAR CUFFS', 'HOMBRES', 'JUEGOS DE ACCESORIOS', 'PIERCINGS', 'PULSERAS', 'SET DE ARETES', 'SETS DE ANILLOS', 'SETS DE ARETES', 'TOBILLERAS', 'TOPITOS', 'ÚLTIMA COLECCIÓN']
+
+export const categoriesData = [
+  "ANILLOS",
+  "ARETES",
+  "CADENITAS",
+  "COLLARES",
+  "EAR CUFFS",
+  "HOMBRES",
+  "JUEGOS DE ACCESORIOS",
+  "PIERCINGS",
+  "PULSERAS",
+  "SET DE ARETES",
+  "SETS DE ANILLOS",
+  "SETS DE ARETES",
+  "TOBILLERAS",
+  "TOPITOS",
+  "ÚLTIMA COLECCIÓN"
+];
+
+export const productsData = [
   {
     "title": "ARETES LIRIA DORADOS REF: B2802",
     "handle": "aretes-liria-dorados-ref-b2802",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -41,7 +63,6 @@
     "title": "CADENITA MOÑO DORADA REF: C885",
     "handle": "cadenita-mo-o-dorada-ref-c885",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -79,7 +100,6 @@
     "title": "ARETES FUSIÓN PLATEADOS REF: B2722",
     "handle": "aretes-fusi-n-plateados-ref-b2722",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -117,7 +137,6 @@
     "title": "CADENA ATLAS DORADA REF: F868",
     "handle": "cadena-atlas-dorada-ref-f868",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -155,7 +174,6 @@
     "title": "TOBILLERA CORAZONES CIRCONES REF: M415",
     "handle": "tobillera-corazones-circones-ref-m415",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -193,7 +211,6 @@
     "title": "ANILLO ALAS DORADO REF: A1921",
     "handle": "anillo-alas-dorado-ref-a1921",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -231,7 +248,6 @@
     "title": "ARETES MAGIA DEL MAR REF: B2782",
     "handle": "aretes-magia-del-mar-ref-b2782",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -269,7 +285,6 @@
     "title": "TOPITOS SEGURIDAD LATIDO REF: L1635",
     "handle": "topitos-seguridad-latido-ref-l1635",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -307,7 +322,6 @@
     "title": "EAR CUFF ARISTA DORADO REF: E329",
     "handle": "ear-cuff-arista-dorado-ref-e329",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -345,7 +359,6 @@
     "title": "COLLAR CORAZÓN ESMERALDA REF: D703",
     "handle": "collar-coraz-n-esmeralda-ref-d703",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -383,7 +396,6 @@
     "title": "JUEGO TRÉBOL ESMERALDA REF: G310",
     "handle": "juego-tr-bol-esmeralda-ref-g310",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -421,7 +433,6 @@
     "title": "EAR CUFF PRISMA PLATEADO REF: E310",
     "handle": "ear-cuff-prisma-plateado-ref-e310",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -459,7 +470,6 @@
     "title": "ARETES BOREAL DORADOS REF: B2702",
     "handle": "aretes-boreal-dorados-ref-b2702",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -497,7 +507,6 @@
     "title": "SET X 3 ANILLOS ONDINA DORADOS REF: J068",
     "handle": "set-x-3-anillos-ondina-dorados-ref-j068",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -535,7 +544,6 @@
     "title": "TOPOS ETÉREA REF: L1613",
     "handle": "topos-et-rea-ref-l1613",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -573,7 +581,6 @@
     "title": "ANILLO CORAZÓN DUAL REF: A1982",
     "handle": "anillo-coraz-n-dual-ref-a1982",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -611,7 +618,6 @@
     "title": "ARETES CORAZÓN OBSIDIANA REF: B2762",
     "handle": "aretes-coraz-n-obsidiana-ref-b2762",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -649,7 +655,6 @@
     "title": "EAR CUFF TRIADA DORADO REF: E389",
     "handle": "ear-cuff-triada-dorado-ref-e389",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -687,7 +692,6 @@
     "title": "RELOJ MUJER ELLIPSE REF: Z011",
     "handle": "reloj-mujer-ellipse-ref-z011",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -725,7 +729,6 @@
     "title": "PULSERA CORAZÓN LAZO REF: I569",
     "handle": "pulsera-coraz-n-lazo-ref-i569",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -763,7 +766,6 @@
     "title": "ARETES ORBE DORADOS REF: B2842",
     "handle": "aretes-orbe-dorados-ref-b2842",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -801,7 +803,6 @@
     "title": "COLLAR CORAZÓN NEGRO REF:D663",
     "handle": "collar-coraz-n-negro-ref-d663",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -839,7 +840,6 @@
     "title": "PULSERA ESENCIA DORADA REF:I355",
     "handle": "pulsera-esencia-dorada-ref-i355",
     "description": "Accesorio de joyería - ÚLTIMA COLECCIÓN",
-    "status": "published",
     "categoria": "ÚLTIMA COLECCIÓN",
     "images": [
       {
@@ -874,10 +874,83 @@
     ]
   },
   {
+    "title": "ANILLO ALAS DORADO REF: A1921",
+    "handle": "anillo-alas-dorado-ref-a1921-1",
+    "description": "Accesorio de joyería - ANILLOS",
+    "categoria": "ANILLOS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p10_img_566.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "A1921",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 6800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "ANILLO CORAZÓN DUAL REF: A1982",
+    "handle": "anillo-coraz-n-dual-ref-a1982-1",
+    "description": "Accesorio de joyería - ANILLOS",
+    "categoria": "ANILLOS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p10_img_943.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "A1982",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 23800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "ANILLO EDERA DORADO REF:A1782",
     "handle": "anillo-edera-dorado-ref-a1782",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -915,7 +988,6 @@
     "title": "ANILLO CÉNIT REF:A1882",
     "handle": "anillo-c-nit-ref-a1882",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -953,7 +1025,6 @@
     "title": "ANILLO DALIA DORADO REF:A1822",
     "handle": "anillo-dalia-dorado-ref-a1822",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -991,7 +1062,6 @@
     "title": "ANILLO GRETA PLATEADO REF:A1742",
     "handle": "anillo-greta-plateado-ref-a1742",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1029,7 +1099,6 @@
     "title": "ANILLO SERPIENTE DORADO REF:A1562",
     "handle": "anillo-serpiente-dorado-ref-a1562",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1067,7 +1136,6 @@
     "title": "ANILLO NARCISA REF: A1284",
     "handle": "anillo-narcisa-ref-a1284",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1105,7 +1173,6 @@
     "title": "ANILLO MARIPOSA VERDE REF: A1402",
     "handle": "anillo-mariposa-verde-ref-a1402",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1143,7 +1210,6 @@
     "title": "ANILLO ROCCA DORADO REF: A765",
     "handle": "anillo-rocca-dorado-ref-a765",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1181,7 +1247,6 @@
     "title": "ANILLO COLIBRÍ PLATEADO REF: A1004",
     "handle": "anillo-colibr-plateado-ref-a1004",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1219,7 +1284,6 @@
     "title": "ANILLO AURUM DORADO REF: A743",
     "handle": "anillo-aurum-dorado-ref-a743",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1257,7 +1321,6 @@
     "title": "ANILLO GIRASOL ÁMBAR REF: A368",
     "handle": "anillo-girasol-mbar-ref-a368",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1295,7 +1358,6 @@
     "title": "ANILLO ROSA PERLADA REF: A306",
     "handle": "anillo-rosa-perlada-ref-a306",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1333,7 +1395,6 @@
     "title": "ANILLO MAGNA DORADO REF: A2461",
     "handle": "anillo-magna-dorado-ref-a2461",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1371,7 +1432,6 @@
     "title": "ANILLO CORAZÓN LISO DORADO TALLA 7 REF:A1721",
     "handle": "anillo-coraz-n-liso-dorado-talla-7-ref-a1721",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1409,7 +1469,6 @@
     "title": "ANILLO ESTRELLITA PLATEADO TALLA 7 REF:A1701",
     "handle": "anillo-estrellita-plateado-talla-7-ref-a1701",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1447,7 +1506,6 @@
     "title": "ANILLO ANÉMONA REF: A1661",
     "handle": "anillo-an-mona-ref-a1661",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1485,7 +1543,6 @@
     "title": "ANILLO DUALIA PLATEADO REF: A1541",
     "handle": "anillo-dualia-plateado-ref-a1541",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1523,7 +1580,6 @@
     "title": "ANILLO ENAMORADO DORADO TALLA 7 REF: A2160",
     "handle": "anillo-enamorado-dorado-talla-7-ref-a2160",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1561,7 +1617,6 @@
     "title": "ANILLO GRETTEL TALLA 7 REF: A1682",
     "handle": "anillo-grettel-talla-7-ref-a1682",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1599,7 +1654,6 @@
     "title": "ANILLO MARIPOSA PERLAS DORADO REF:A1900",
     "handle": "anillo-mariposa-perlas-dorado-ref-a1900",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1637,7 +1691,6 @@
     "title": "ANILLO SOLARIS REF: A1423",
     "handle": "anillo-solaris-ref-a1423",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1675,7 +1728,6 @@
     "title": "ANILLO ELEFANTE DORADO REF: A1521",
     "handle": "anillo-elefante-dorado-ref-a1521",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1713,7 +1765,6 @@
     "title": "ANILLO RENATA ORO ROSA REF: A067",
     "handle": "anillo-renata-oro-rosa-ref-a067",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1751,7 +1802,6 @@
     "title": "ANILLO DUNA DORADO REF: A1244",
     "handle": "anillo-duna-dorado-ref-a1244",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1789,7 +1839,6 @@
     "title": "ANILLO PIÑA DORADO REF: A1162",
     "handle": "anillo-pi-a-dorado-ref-a1162",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1827,7 +1876,6 @@
     "title": "ANILLO ISOLDA DORADO REF: A682",
     "handle": "anillo-isolda-dorado-ref-a682",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1865,7 +1913,6 @@
     "title": "ANILLO CORAZÓN FLOR DORADO REF: A2241",
     "handle": "anillo-coraz-n-flor-dorado-ref-a2241",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1903,7 +1950,6 @@
     "title": "ANILLO GRETEL DORADO REF: A1483",
     "handle": "anillo-gretel-dorado-ref-a1483",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1941,7 +1987,6 @@
     "title": "ANILLO VICTORIA DORADO REF: A1303",
     "handle": "anillo-victoria-dorado-ref-a1303",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -1979,7 +2024,6 @@
     "title": "ANILLO MARIENE REF: A983",
     "handle": "anillo-mariene-ref-a983",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2017,7 +2061,6 @@
     "title": "ANILLO ESPIGA DORADO TALLA 7 REF: A1343",
     "handle": "anillo-espiga-dorado-talla-7-ref-a1343",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2055,7 +2098,6 @@
     "title": "ANILLO PIÑA DORADO TALLA 7 REF:A1800",
     "handle": "anillo-pi-a-dorado-talla-7-ref-a1800",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2093,7 +2135,6 @@
     "title": "ANILLO ATHENA DORADO TALLA 8 REF:A703",
     "handle": "anillo-athena-dorado-talla-8-ref-a703",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2131,7 +2172,6 @@
     "title": "ANILLO ELECTRO PLATEADO TALLA 7 REF: A1262",
     "handle": "anillo-electro-plateado-talla-7-ref-a1262",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2169,7 +2209,6 @@
     "title": "ANILLO HOJA DORADO REF: A1601",
     "handle": "anillo-hoja-dorado-ref-a1601",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2207,7 +2246,6 @@
     "title": "ANILLO COPO DE NIEVE PLATEADO TALLA 7 REF: A147",
     "handle": "anillo-copo-de-nieve-plateado-talla-7-ref-a147",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2245,7 +2283,6 @@
     "title": "ANILLO CÍRCULO PLATEADO REF: A584",
     "handle": "anillo-c-rculo-plateado-ref-a584",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2283,7 +2320,6 @@
     "title": "ANILLO ELEFANTE PLATEADO TALLA 7 REF: A029",
     "handle": "anillo-elefante-plateado-talla-7-ref-a029",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2321,7 +2357,6 @@
     "title": "ANILLO ROSA ORO ROSA TALLA 7 REF: A643",
     "handle": "anillo-rosa-oro-rosa-talla-7-ref-a643",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2359,7 +2394,6 @@
     "title": "ANILLO ALAS PLATEADO REF: A3500",
     "handle": "anillo-alas-plateado-ref-a3500",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2397,7 +2431,6 @@
     "title": "ANILLO TRÉBOL DORADO TALLA 7 REF: A964",
     "handle": "anillo-tr-bol-dorado-talla-7-ref-a964",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2435,7 +2468,6 @@
     "title": "ANILLO SERPIENTE DORADO REF: A1442",
     "handle": "anillo-serpiente-dorado-ref-a1442",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2473,7 +2505,6 @@
     "title": "ANILLO CORAZÓN PLATEADO TALLA 7 REF: A3520",
     "handle": "anillo-coraz-n-plateado-talla-7-ref-a3520",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2511,7 +2542,6 @@
     "title": "ANILLO MEDIA LUNA DORADO TALLA 7 REF:A3580",
     "handle": "anillo-media-luna-dorado-talla-7-ref-a3580",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2549,7 +2579,6 @@
     "title": "ANILLO DOBLE CORAZÓN DORADO REF: A3400",
     "handle": "anillo-doble-coraz-n-dorado-ref-a3400",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [],
     "options": [
@@ -2583,7 +2612,6 @@
     "title": "ANILLO AVIÓN PLATEADO TALLA 7 REF: A3380",
     "handle": "anillo-avi-n-plateado-talla-7-ref-a3380",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2621,7 +2649,6 @@
     "title": "ANILLO CORAZÓN DORADO TALLA 7 REF: A3300",
     "handle": "anillo-coraz-n-dorado-talla-7-ref-a3300",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2659,7 +2686,6 @@
     "title": "ANILLO LUNA ESTRELLA PLATEADO REF: A3240",
     "handle": "anillo-luna-estrella-plateado-ref-a3240",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2697,7 +2723,6 @@
     "title": "ANILLO LUNA DORADO TALLA 7 REF:A1022",
     "handle": "anillo-luna-dorado-talla-7-ref-a1022",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2735,7 +2760,6 @@
     "title": "ANILLO TRÉBOL CORAZONES DORADO TALLA 7 REF: A2840",
     "handle": "anillo-tr-bol-corazones-dorado-talla-7-ref-a2840",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2773,7 +2797,6 @@
     "title": "ANILLO CORAZÓN ORO ROSA TALLA 7 REF: A3120",
     "handle": "anillo-coraz-n-oro-rosa-talla-7-ref-a3120",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [],
     "options": [
@@ -2807,7 +2830,6 @@
     "title": "ANILLO PINGÜINO PLATEADO TALLA 7 REF: A2880",
     "handle": "anillo-ping-ino-plateado-talla-7-ref-a2880",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2845,7 +2867,6 @@
     "title": "ANILLO ESTRELLITA DORADO TALLA 7 REF: A2800",
     "handle": "anillo-estrellita-dorado-talla-7-ref-a2800",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2883,7 +2904,6 @@
     "title": "ANILLO ESPIGA PLATEADO TALLA 7 REF: A2860",
     "handle": "anillo-espiga-plateado-talla-7-ref-a2860",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2921,7 +2941,6 @@
     "title": "ANILLO ESPIGAS ORO ROSA TALLA 7 REF:A1042",
     "handle": "anillo-espigas-oro-rosa-talla-7-ref-a1042",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2959,7 +2978,6 @@
     "title": "ANILLO SERPIENTE VERDE REF: A2820",
     "handle": "anillo-serpiente-verde-ref-a2820",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -2997,7 +3015,6 @@
     "title": "ANILLO CALAVERAS DORADO TALLA 7 REF: A2920",
     "handle": "anillo-calaveras-dorado-talla-7-ref-a2920",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3035,7 +3052,6 @@
     "title": "ANILLO VUELO DE MARIPOSAS REF:A2720",
     "handle": "anillo-vuelo-de-mariposas-ref-a2720",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3073,7 +3089,6 @@
     "title": "ANILLO ROMANO DORADO REF: A2340",
     "handle": "anillo-romano-dorado-ref-a2340",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3111,7 +3126,6 @@
     "title": "ANILLO HOJA CIRCONES DORADO REF: A2480",
     "handle": "anillo-hoja-circones-dorado-ref-a2480",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [],
     "options": [
@@ -3145,7 +3159,6 @@
     "title": "Accesorios",
     "handle": "accesorios",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [],
     "options": [
@@ -3179,7 +3192,6 @@
     "title": "ANILLO ÁNGEL PLATEADO REF:A2740",
     "handle": "anillo-ngel-plateado-ref-a2740",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3217,7 +3229,6 @@
     "title": "ANILLO LUNA ESTRELLAS PLATEADO TALLA 7 REF:A2540",
     "handle": "anillo-luna-estrellas-plateado-talla-7-ref-a2540",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3255,7 +3266,6 @@
     "title": "ANILLO ELECTRO CORAZÓN PLATEADO TALLA 7 REF: A2420",
     "handle": "anillo-electro-coraz-n-plateado-talla-7-ref-a2420",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3293,7 +3303,6 @@
     "title": "ANILLO ESTRELLITA ORO ROSA TALLA 7 REF: A2040",
     "handle": "anillo-estrellita-oro-rosa-talla-7-ref-a2040",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3331,7 +3340,6 @@
     "title": "ANILLO SERPIENTE OJOS NEGROS REF: A2280",
     "handle": "anillo-serpiente-ojos-negros-ref-a2280",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3369,7 +3377,6 @@
     "title": "ANILLO ELEFANTE DORADO TALLA 7 REF: A2120",
     "handle": "anillo-elefante-dorado-talla-7-ref-a2120",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3407,7 +3414,6 @@
     "title": "ANILLO ROSA DORADO TALLA 7 REF:A1840",
     "handle": "anillo-rosa-dorado-talla-7-ref-a1840",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3445,7 +3451,6 @@
     "title": "ANILLO TRES ESTRELLAS DORADO TALLA 7 REF:A1960",
     "handle": "anillo-tres-estrellas-dorado-talla-7-ref-a1960",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3483,7 +3488,6 @@
     "title": "ANILLO ALAS DORADO REF: A124",
     "handle": "anillo-alas-dorado-ref-a124",
     "description": "Accesorio de joyería - ANILLOS",
-    "status": "published",
     "categoria": "ANILLOS",
     "images": [
       {
@@ -3518,10 +3522,231 @@
     ]
   },
   {
+    "title": "ARETES LIRIA DORADOS REF: B2802",
+    "handle": "aretes-liria-dorados-ref-b2802-1",
+    "description": "Accesorio de joyería - ARETES",
+    "categoria": "ARETES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p31_img_854.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "B2802",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 20800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "ARETES FUSIÓN PLATEADOS REF: B2722",
+    "handle": "aretes-fusi-n-plateados-ref-b2722-1",
+    "description": "Accesorio de joyería - ARETES",
+    "categoria": "ARETES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p31_img_223.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "B2722",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 21800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "ARETES MAGIA DEL MAR REF: B2782",
+    "handle": "aretes-magia-del-mar-ref-b2782-1",
+    "description": "Accesorio de joyería - ARETES",
+    "categoria": "ARETES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p31_img_599.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "B2782",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 29600,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "ARETES BOREAL DORADOS REF: B2702",
+    "handle": "aretes-boreal-dorados-ref-b2702-1",
+    "description": "Accesorio de joyería - ARETES",
+    "categoria": "ARETES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p31_img_832.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "B2702",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 22600,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "ARETES CORAZÓN OBSIDIANA REF: B2762",
+    "handle": "aretes-coraz-n-obsidiana-ref-b2762-1",
+    "description": "Accesorio de joyería - ARETES",
+    "categoria": "ARETES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p32_img_977.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "B2762",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 26000,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "ARETES ORBE DORADOS REF: B2842",
+    "handle": "aretes-orbe-dorados-ref-b2842-1",
+    "description": "Accesorio de joyería - ARETES",
+    "categoria": "ARETES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p32_img_1154.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "B2842",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 17600,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "CANDONGAS LÍA DORADAS REF:B2564",
     "handle": "candongas-l-a-doradas-ref-b2564",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3559,7 +3784,6 @@
     "title": "ARETES CORAZONES PERLADOS REF:B2583",
     "handle": "aretes-corazones-perlados-ref-b2583",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3597,7 +3821,6 @@
     "title": "ARETES ESPIRALES DORADOS REF:B2604",
     "handle": "aretes-espirales-dorados-ref-b2604",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3635,7 +3858,6 @@
     "title": "ARETES ESTRELLAS PLANETAS REF:B2622",
     "handle": "aretes-estrellas-planetas-ref-b2622",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3673,7 +3895,6 @@
     "title": "ARETES MINI GOTAS DORADOS REF:B2523",
     "handle": "aretes-mini-gotas-dorados-ref-b2523",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3711,7 +3932,6 @@
     "title": "CANDONGAS TRENZADAS PLATEADAS REF:B2643",
     "handle": "candongas-trenzadas-plateadas-ref-b2643",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3749,7 +3969,6 @@
     "title": "ARETES LUNAS PERLAS REF:B2504",
     "handle": "aretes-lunas-perlas-ref-b2504",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3787,7 +4006,6 @@
     "title": "ARETES MOÑOS PERLAS REF:B2383",
     "handle": "aretes-mo-os-perlas-ref-b2383",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3825,7 +4043,6 @@
     "title": "CANDONGAS 50 MM DORADAS REF:B2423",
     "handle": "candongas-50-mm-doradas-ref-b2423",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3863,7 +4080,6 @@
     "title": "ARETES CONCHAS DORADOS REF:B2443",
     "handle": "aretes-conchas-dorados-ref-b2443",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3901,7 +4117,6 @@
     "title": "ARETES PERLAS MULTIUSOS REF: B1966",
     "handle": "aretes-perlas-multiusos-ref-b1966",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3939,7 +4154,6 @@
     "title": "ARETES HELIA PLATEADOS REF: B1847",
     "handle": "aretes-helia-plateados-ref-b1847",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -3977,7 +4191,6 @@
     "title": "ARETES SIRA DORADOS REF: B1569",
     "handle": "aretes-sira-dorados-ref-b1569",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4015,7 +4228,6 @@
     "title": "ARETES SERPIENTES DORADOS REF: B2025",
     "handle": "aretes-serpientes-dorados-ref-b2025",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4053,7 +4265,6 @@
     "title": "ARETES CARACOL PLATEADOS REF: B1147",
     "handle": "aretes-caracol-plateados-ref-b1147",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4091,7 +4302,6 @@
     "title": "ARETES MOÑO CORAZONES REF: B706",
     "handle": "aretes-mo-o-corazones-ref-b706",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4129,7 +4339,6 @@
     "title": "ARETES ALBOR DORADOS REF: B789",
     "handle": "aretes-albor-dorados-ref-b789",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4167,7 +4376,6 @@
     "title": "CANDONGAS CLARA PLATEADAS REF: B1097",
     "handle": "candongas-clara-plateadas-ref-b1097",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4205,7 +4413,6 @@
     "title": "ARETES ROSELINE REF: B1108",
     "handle": "aretes-roseline-ref-b1108",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4243,7 +4450,6 @@
     "title": "ARETES ÓRBITA BICOLOR REF: B1488",
     "handle": "aretes-rbita-bicolor-ref-b1488",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4281,7 +4487,6 @@
     "title": "ARETES IDILIO DORADOS REF: B847",
     "handle": "aretes-idilio-dorados-ref-b847",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4319,7 +4524,6 @@
     "title": "ARETES AINEH PLATEADOS REF: B487",
     "handle": "aretes-aineh-plateados-ref-b487",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4357,7 +4561,6 @@
     "title": "ARETES MEDUSA DORADOS REF: B645",
     "handle": "aretes-medusa-dorados-ref-b645",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4395,7 +4598,6 @@
     "title": "CANDONGAS SENDA DORADAS REF: B371",
     "handle": "candongas-senda-doradas-ref-b371",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4433,7 +4635,6 @@
     "title": "ARETES SOLEA DORADOS REF: B232",
     "handle": "aretes-solea-dorados-ref-b232",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4471,7 +4672,6 @@
     "title": "ARETES LATIDO DORADOS REF: B2324",
     "handle": "aretes-latido-dorados-ref-b2324",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4509,7 +4709,6 @@
     "title": "ARETES LAZO CORAZÓN PLATEADO REF: B2363",
     "handle": "aretes-lazo-coraz-n-plateado-ref-b2363",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4547,7 +4746,6 @@
     "title": "CANDONGAS AURALIA REF:B2166",
     "handle": "candongas-auralia-ref-b2166",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4585,7 +4783,6 @@
     "title": "ARETES LANGOSTA DORADOS REF:B2186",
     "handle": "aretes-langosta-dorados-ref-b2186",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4623,7 +4820,6 @@
     "title": "ARETES RAYOS CADENAS DORADOS REF: B1704",
     "handle": "aretes-rayos-cadenas-dorados-ref-b1704",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4661,7 +4857,6 @@
     "title": "ARETES MARIPOSAS PLATEADOS REF: B1466",
     "handle": "aretes-mariposas-plateados-ref-b1466",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4699,7 +4894,6 @@
     "title": "ARETES CONCHAS ESTRELLAS REF: B1224",
     "handle": "aretes-conchas-estrellas-ref-b1224",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4737,7 +4931,6 @@
     "title": "ARETES CARACOLA DORADOS REF:B766",
     "handle": "aretes-caracola-dorados-ref-b766",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4775,7 +4968,6 @@
     "title": "ARETES CÍRCULOS PERLA DORADOS REF:B1298",
     "handle": "aretes-c-rculos-perla-dorados-ref-b1298",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4813,7 +5005,6 @@
     "title": "ARETES ELEONORA REF:B629",
     "handle": "aretes-eleonora-ref-b629",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4851,7 +5042,6 @@
     "title": "ARETES ESTRELLAS CIRCONES DORADOS REF: B584",
     "handle": "aretes-estrellas-circones-dorados-ref-b584",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4889,7 +5079,6 @@
     "title": "ARETES CORAZONES MARTILLADOS REF: B2003",
     "handle": "aretes-corazones-martillados-ref-b2003",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4927,7 +5116,6 @@
     "title": "CANDONGAS MARIPOSAS PLATEADAS REF: B2064",
     "handle": "candongas-mariposas-plateadas-ref-b2064",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -4965,7 +5153,6 @@
     "title": "ARETES SERPIENTES CIRCONES REF: B1866",
     "handle": "aretes-serpientes-circones-ref-b1866",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5003,7 +5190,6 @@
     "title": "ARETES AINEH DORADOS REF: B1326",
     "handle": "aretes-aineh-dorados-ref-b1326",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5041,7 +5227,6 @@
     "title": "ARETES MULTIUSOS PLATEADOS REF: B1826",
     "handle": "aretes-multiusos-plateados-ref-b1826",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5079,7 +5264,6 @@
     "title": "ARETES LUCÍA PLATEADOS REF: B1067",
     "handle": "aretes-luc-a-plateados-ref-b1067",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5117,7 +5301,6 @@
     "title": "ARETES LUNA MENGUANTE PLATEADOS REF: B1257",
     "handle": "aretes-luna-menguante-plateados-ref-b1257",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5155,7 +5338,6 @@
     "title": "ARETES ESTRELLAS BICOLOR REF: B1684",
     "handle": "aretes-estrellas-bicolor-ref-b1684",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5193,7 +5375,6 @@
     "title": "ARETES CROISSANT DORADOS REF: B1745",
     "handle": "aretes-croissant-dorados-ref-b1745",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5231,7 +5412,6 @@
     "title": "ARETES ADHARA DORADOS REF: B1365",
     "handle": "aretes-adhara-dorados-ref-b1365",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5269,7 +5449,6 @@
     "title": "CANDONGAS NUDO BICOLOR REF: B1383",
     "handle": "candongas-nudo-bicolor-ref-b1383",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5307,7 +5486,6 @@
     "title": "ARETES ESPIGAS DORADOS REF: B1286",
     "handle": "aretes-espigas-dorados-ref-b1286",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5345,7 +5523,6 @@
     "title": "ARETES HOJAS CADENAS DORADOS REF: B109",
     "handle": "aretes-hojas-cadenas-dorados-ref-b109",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5383,7 +5560,6 @@
     "title": "ARETES LAZO PLATEADOS REF: B1446",
     "handle": "aretes-lazo-plateados-ref-b1446",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5421,7 +5597,6 @@
     "title": "ARETES CANGREJOS DORADOS REF: B887",
     "handle": "aretes-cangrejos-dorados-ref-b887",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5459,7 +5634,6 @@
     "title": "ARETES CUERNOS PLATEADOS REF: B987",
     "handle": "aretes-cuernos-plateados-ref-b987",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5497,7 +5671,6 @@
     "title": "ARETES ESTRELLA CORAZÓN MARTILLADOS REF: B1167",
     "handle": "aretes-estrella-coraz-n-martillados-ref-b1167",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5535,7 +5708,6 @@
     "title": "CANDONGAS CRUCES DORADAS REF: B287",
     "handle": "candongas-cruces-doradas-ref-b287",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5573,7 +5745,6 @@
     "title": "ARETES GRETEL DORADOS REF:B1045",
     "handle": "aretes-gretel-dorados-ref-b1045",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5611,7 +5782,6 @@
     "title": "ARETES RAYOS CADENAS PLATEADOS REF: B3341",
     "handle": "aretes-rayos-cadenas-plateados-ref-b3341",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5649,7 +5819,6 @@
     "title": "CANDONGAS CRUCES PLATEADAS REF:B2822",
     "handle": "candongas-cruces-plateadas-ref-b2822",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5687,7 +5856,6 @@
     "title": "CANDONGAS LISA PLATEADAS REF:B326",
     "handle": "candongas-lisa-plateadas-ref-b326",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5725,7 +5893,6 @@
     "title": "ARETES CORAZONES LAZOS DORADOS REF:B2543",
     "handle": "aretes-corazones-lazos-dorados-ref-b2543",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5763,7 +5930,6 @@
     "title": "ARETES DAMIANA DORADOS REF: B1438",
     "handle": "aretes-damiana-dorados-ref-b1438",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5801,7 +5967,6 @@
     "title": "ARETES ARCE DORADOS REF:B1087",
     "handle": "aretes-arce-dorados-ref-b1087",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5839,7 +6004,6 @@
     "title": "ARETES ESTRELLA PERLADA DORADOS REF:B1007",
     "handle": "aretes-estrella-perlada-dorados-ref-b1007",
     "description": "Accesorio de joyería - ARETES",
-    "status": "published",
     "categoria": "ARETES",
     "images": [
       {
@@ -5874,10 +6038,46 @@
     ]
   },
   {
+    "title": "CADENITA MOÑO DORADA REF: C885",
+    "handle": "cadenita-mo-o-dorada-ref-c885-1",
+    "description": "Accesorio de joyería - CADENITAS",
+    "categoria": "CADENITAS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p48_img_1187.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "C885",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 19800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "CADENA GRACIA DORADA REF:C646",
     "handle": "cadena-gracia-dorada-ref-c646",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -5915,7 +6115,6 @@
     "title": "CADENA GOTA PLATEADA REF:C567",
     "handle": "cadena-gota-plateada-ref-c567",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -5953,7 +6152,6 @@
     "title": "CADENA DALIA DORADA REF: C544",
     "handle": "cadena-dalia-dorada-ref-c544",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -5991,7 +6189,6 @@
     "title": "CADENA ROSA VINTAGE REF: C467",
     "handle": "cadena-rosa-vintage-ref-c467",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6029,7 +6226,6 @@
     "title": "CADENA ALMA SILVESTRE REF: C168",
     "handle": "cadena-alma-silvestre-ref-c168",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6067,7 +6263,6 @@
     "title": "CADENITA ROMANA DORADA REF: C145",
     "handle": "cadenita-romana-dorada-ref-c145",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6105,7 +6300,6 @@
     "title": "CADENITA BELLA Y BESTIA REF: C065",
     "handle": "cadenita-bella-y-bestia-ref-c065",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6143,7 +6337,6 @@
     "title": "CADENA ALMA VIAJERA REF: C864",
     "handle": "cadena-alma-viajera-ref-c864",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6181,7 +6374,6 @@
     "title": "CADENA AMANDA REF: C904",
     "handle": "cadena-amanda-ref-c904",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6219,7 +6411,6 @@
     "title": "CADENA ESPIGAS LUNA PLATEADA REF:C764",
     "handle": "cadena-espigas-luna-plateada-ref-c764",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6257,7 +6448,6 @@
     "title": "CADENA SOUL SISTERS DORADA REF: C1344",
     "handle": "cadena-soul-sisters-dorada-ref-c1344",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6295,7 +6485,6 @@
     "title": "CADENA STRONG PLATEADA REF: C1482",
     "handle": "cadena-strong-plateada-ref-c1482",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6333,7 +6522,6 @@
     "title": "RELICARIO HUELLA CORAZÓN REF:C327",
     "handle": "relicario-huella-coraz-n-ref-c327",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6371,7 +6559,6 @@
     "title": "COLLAR LA SIRENITA REF:C245",
     "handle": "collar-la-sirenita-ref-c245",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6409,7 +6596,6 @@
     "title": "CADENA BEST FRIENDS PLATEADA REF: C782",
     "handle": "cadena-best-friends-plateada-ref-c782",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6447,7 +6633,6 @@
     "title": "RELICARIO CORAZÓN GRABADO DORADO REF: C127",
     "handle": "relicario-coraz-n-grabado-dorado-ref-c127",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6485,7 +6670,6 @@
     "title": "CADENA SOUL SISTERS PLATEADA REF: C844",
     "handle": "cadena-soul-sisters-plateada-ref-c844",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6523,7 +6707,6 @@
     "title": "CADENA SHINE DORADA REF: C1062",
     "handle": "cadena-shine-dorada-ref-c1062",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6561,7 +6744,6 @@
     "title": "CADENA MAMÁ DULCE ESPERA REF: C626",
     "handle": "cadena-mam-dulce-espera-ref-c626",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6599,7 +6781,6 @@
     "title": "CADENA GRANO DE CAFÉ REF: C506",
     "handle": "cadena-grano-de-caf-ref-c506",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6637,7 +6818,6 @@
     "title": "CADENA MANOS CORAZÓN REF:C187",
     "handle": "cadena-manos-coraz-n-ref-c187",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6675,7 +6855,6 @@
     "title": "CADENA FLECHA PLATEADA REF: C743",
     "handle": "cadena-flecha-plateada-ref-c743",
     "description": "Accesorio de joyería - CADENITAS",
-    "status": "published",
     "categoria": "CADENITAS",
     "images": [
       {
@@ -6710,10 +6889,46 @@
     ]
   },
   {
+    "title": "COLLAR CORAZÓN ESMERALDA REF: D703",
+    "handle": "collar-coraz-n-esmeralda-ref-d703-1",
+    "description": "Accesorio de joyería - COLLARES",
+    "categoria": "COLLARES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p55_img_710.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "D703",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 29400,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "COLLAR CRUCES DORADO REF:D683",
     "handle": "collar-cruces-dorado-ref-d683",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6748,10 +6963,46 @@
     ]
   },
   {
+    "title": "COLLAR CORAZÓN NEGRO REF:D663",
+    "handle": "collar-coraz-n-negro-ref-d663-1",
+    "description": "Accesorio de joyería - COLLARES",
+    "categoria": "COLLARES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p55_img_1188.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "D663",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 33200,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "COLLAR CORAZÓN CIRCÓN REF:D643",
     "handle": "collar-coraz-n-circ-n-ref-d643",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6789,7 +7040,6 @@
     "title": "COLLAR VIDA ROSA REF: D326",
     "handle": "collar-vida-rosa-ref-d326",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6827,7 +7077,6 @@
     "title": "COLLAR VIRGEN PERLAS REF: D286",
     "handle": "collar-virgen-perlas-ref-d286",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6865,7 +7114,6 @@
     "title": "COLLAR TRONO ESMERALDA REF: D168",
     "handle": "collar-trono-esmeralda-ref-d168",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6903,7 +7151,6 @@
     "title": "COLLAR DOBLE CORAZÓN NEGRO REF: D603",
     "handle": "collar-doble-coraz-n-negro-ref-d603",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6941,7 +7188,6 @@
     "title": "CADENA DOBLE LUNAS ESTRELLAS REF:D583",
     "handle": "cadena-doble-lunas-estrellas-ref-d583",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -6979,7 +7225,6 @@
     "title": "COLLAR CORAZÓN DE LUNA REF: D503",
     "handle": "collar-coraz-n-de-luna-ref-d503",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7017,7 +7262,6 @@
     "title": "COLLAR CORAZONES BLANCOS REF:D483",
     "handle": "collar-corazones-blancos-ref-d483",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7055,7 +7299,6 @@
     "title": "COLLAR SUSURRO MARINO PLATEADO REF: D031",
     "handle": "collar-susurro-marino-plateado-ref-d031",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7093,7 +7336,6 @@
     "title": "COLLAR OCÉANO DORADO REF: D463",
     "handle": "collar-oc-ano-dorado-ref-d463",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7131,7 +7373,6 @@
     "title": "COLLAR CORAZÓN ESLABONES REF: D089",
     "handle": "collar-coraz-n-eslabones-ref-d089",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7169,7 +7410,6 @@
     "title": "LLAMADOR ÁNGELES ESFERA DORADA REF: D186",
     "handle": "llamador-ngeles-esfera-dorada-ref-d186",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7207,7 +7447,6 @@
     "title": "COLLAR NAIA REF: D128",
     "handle": "collar-naia-ref-d128",
     "description": "Accesorio de joyería - COLLARES",
-    "status": "published",
     "categoria": "COLLARES",
     "images": [
       {
@@ -7242,10 +7481,120 @@
     ]
   },
   {
+    "title": "EAR CUFF ARISTA DORADO REF: E329",
+    "handle": "ear-cuff-arista-dorado-ref-e329-1",
+    "description": "Accesorio de joyería - EAR CUFFS",
+    "categoria": "EAR CUFFS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p59_img_688.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "E329",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 7200,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "EAR CUFF PRISMA PLATEADO REF: E310",
+    "handle": "ear-cuff-prisma-plateado-ref-e310-1",
+    "description": "Accesorio de joyería - EAR CUFFS",
+    "categoria": "EAR CUFFS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p59_img_810.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "E310",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 15000,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "EAR CUFF TRIADA DORADO REF: E389",
+    "handle": "ear-cuff-triada-dorado-ref-e389-1",
+    "description": "Accesorio de joyería - EAR CUFFS",
+    "categoria": "EAR CUFFS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p59_img_1010.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "E389",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 12000,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "EAR CUFF GRETTEL REF:E1404",
     "handle": "ear-cuff-grettel-ref-e1404",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7283,7 +7632,6 @@
     "title": "EAR CUFF FLECHA CORAZÓN REF:E1384",
     "handle": "ear-cuff-flecha-coraz-n-ref-e1384",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7321,7 +7669,6 @@
     "title": "EAR CUFF ESPIGAS PERLA REF:E1364",
     "handle": "ear-cuff-espigas-perla-ref-e1364",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7359,7 +7706,6 @@
     "title": "EAR CUFF DELIA DORADO REF:E1344",
     "handle": "ear-cuff-delia-dorado-ref-e1344",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7397,7 +7743,6 @@
     "title": "EAR CUFF NEILA PLATEADO REF: E1304",
     "handle": "ear-cuff-neila-plateado-ref-e1304",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7435,7 +7780,6 @@
     "title": "EAR CUFF ZARA DORADO REF: E1324",
     "handle": "ear-cuff-zara-dorado-ref-e1324",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7473,7 +7817,6 @@
     "title": "EAR CUFF ANDRÓMEDA REF: E1284",
     "handle": "ear-cuff-andr-meda-ref-e1284",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7511,7 +7854,6 @@
     "title": "EAR CUFF ADELINA DORADO REF: E1224",
     "handle": "ear-cuff-adelina-dorado-ref-e1224",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7549,7 +7891,6 @@
     "title": "EAR CUFF ARIA DORADO REF: E1244",
     "handle": "ear-cuff-aria-dorado-ref-e1244",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7587,7 +7928,6 @@
     "title": "EAR CUFF ESPIGA DORADO REF: E1204",
     "handle": "ear-cuff-espiga-dorado-ref-e1204",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7625,7 +7965,6 @@
     "title": "EAR CUFF CORAZÓN PLATEADO REF: E1264",
     "handle": "ear-cuff-coraz-n-plateado-ref-e1264",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7663,7 +8002,6 @@
     "title": "EAR CUFF ÓNIX REF: E1184",
     "handle": "ear-cuff-nix-ref-e1184",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7701,7 +8039,6 @@
     "title": "EAR CUFF ANALÍ DORADO REF: E118",
     "handle": "ear-cuff-anal-dorado-ref-e118",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7739,7 +8076,6 @@
     "title": "EAR CUFF ORLENA REF: E036",
     "handle": "ear-cuff-orlena-ref-e036",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7777,7 +8113,6 @@
     "title": "EAR CUFF AURELIA DORADO REF: E073",
     "handle": "ear-cuff-aurelia-dorado-ref-e073",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7815,7 +8150,6 @@
     "title": "EAR CUFF BOLDA DORADO REF: E1145",
     "handle": "ear-cuff-bolda-dorado-ref-e1145",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7853,7 +8187,6 @@
     "title": "EAR CUFF LUMIRA PLATEADO REF: E1165",
     "handle": "ear-cuff-lumira-plateado-ref-e1165",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7891,7 +8224,6 @@
     "title": "EAR CUFF ASCENDA DORADO REF: E1125",
     "handle": "ear-cuff-ascenda-dorado-ref-e1125",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7929,7 +8261,6 @@
     "title": "EAR CUFF CHUNKY CORAZONES REF:E1105",
     "handle": "ear-cuff-chunky-corazones-ref-e1105",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -7967,7 +8298,6 @@
     "title": "EAR CUFF OXIRA PLATEADO REF:E1085",
     "handle": "ear-cuff-oxira-plateado-ref-e1085",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8005,7 +8335,6 @@
     "title": "EAR CUFF TRINA PLATEADO REF: E1025",
     "handle": "ear-cuff-trina-plateado-ref-e1025",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8043,7 +8372,6 @@
     "title": "EAR CUFF NAIRA DORADO REF: E905",
     "handle": "ear-cuff-naira-dorado-ref-e905",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8081,7 +8409,6 @@
     "title": "EAR CUFF AUREA REF:E845",
     "handle": "ear-cuff-aurea-ref-e845",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8119,7 +8446,6 @@
     "title": "EAR CUFF AMARIEL REF: E449",
     "handle": "ear-cuff-amariel-ref-e449",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8157,7 +8483,6 @@
     "title": "EAR CUFF VELIRA PLATEADO REF: E133",
     "handle": "ear-cuff-velira-plateado-ref-e133",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8195,7 +8520,6 @@
     "title": "EAR CUFF RÚSTICO DORADO REF: E805",
     "handle": "ear-cuff-r-stico-dorado-ref-e805",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8233,7 +8557,6 @@
     "title": "EAR CUFF ISADORA DORADO REF: E725",
     "handle": "ear-cuff-isadora-dorado-ref-e725",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8271,7 +8594,6 @@
     "title": "EAR CUFF CORAZONES DORADO REF: E765",
     "handle": "ear-cuff-corazones-dorado-ref-e765",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8309,7 +8631,6 @@
     "title": "EAR CUFF JOSEFINA DORADO REF: E668",
     "handle": "ear-cuff-josefina-dorado-ref-e668",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8347,7 +8668,6 @@
     "title": "EAR CUFF ZIGZAG PLATEADO REF: E686",
     "handle": "ear-cuff-zigzag-plateado-ref-e686",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8385,7 +8705,6 @@
     "title": "EAR CUFF CORDELIA DORADO REF: E646",
     "handle": "ear-cuff-cordelia-dorado-ref-e646",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8423,7 +8742,6 @@
     "title": "EAR CUFF REGINA DORADO REF: E706",
     "handle": "ear-cuff-regina-dorado-ref-e706",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8461,7 +8779,6 @@
     "title": "EAR CUFF ARTEMISA PLATEADO REF: E627",
     "handle": "ear-cuff-artemisa-plateado-ref-e627",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8499,7 +8816,6 @@
     "title": "EAR CUFF JAGUAR REF:E090",
     "handle": "ear-cuff-jaguar-ref-e090",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8537,7 +8853,6 @@
     "title": "EAR CUFF ESME DORADO REF:E194",
     "handle": "ear-cuff-esme-dorado-ref-e194",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8575,7 +8890,6 @@
     "title": "EAR CUFF LETICIA PLATEADO REF: E566",
     "handle": "ear-cuff-leticia-plateado-ref-e566",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8613,7 +8927,6 @@
     "title": "EAR CUFF MARIPOSAS REF: E587",
     "handle": "ear-cuff-mariposas-ref-e587",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8651,7 +8964,6 @@
     "title": "EAR CUFF ENORA DORADO REF: E527",
     "handle": "ear-cuff-enora-dorado-ref-e527",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8689,7 +9001,6 @@
     "title": "EAR CUFF FLOR PERLA DORADO REF: E606",
     "handle": "ear-cuff-flor-perla-dorado-ref-e606",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8727,7 +9038,6 @@
     "title": "EAR CUFF DOBLE CORAZONES REF:E343",
     "handle": "ear-cuff-doble-corazones-ref-e343",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8765,7 +9075,6 @@
     "title": "EAR CUFF MANO DORADA REF: E354",
     "handle": "ear-cuff-mano-dorada-ref-e354",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8803,7 +9112,6 @@
     "title": "EAR CUFF PERLAS DORADO REF: E252",
     "handle": "ear-cuff-perlas-dorado-ref-e252",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8841,7 +9149,6 @@
     "title": "EAR CUFF ESTRELLA NEGRA REF: E487",
     "handle": "ear-cuff-estrella-negra-ref-e487",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8879,7 +9186,6 @@
     "title": "EAR CUFF ALINA PLATEADO REF: E467",
     "handle": "ear-cuff-alina-plateado-ref-e467",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8917,7 +9223,6 @@
     "title": "EAR CUFF ESMERALDA PLATEADO REF: E407",
     "handle": "ear-cuff-esmeralda-plateado-ref-e407",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8955,7 +9260,6 @@
     "title": "EAR CUFF CORAZÓN CIRCÓN REF: E289",
     "handle": "ear-cuff-coraz-n-circ-n-ref-e289",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -8993,7 +9297,6 @@
     "title": "EAR CUFF ALHENA DORADO REF: E229",
     "handle": "ear-cuff-alhena-dorado-ref-e229",
     "description": "Accesorio de joyería - EAR CUFFS",
-    "status": "published",
     "categoria": "EAR CUFFS",
     "images": [
       {
@@ -9028,10 +9331,46 @@
     ]
   },
   {
+    "title": "CADENA ATLAS DORADA REF: F868",
+    "handle": "cadena-atlas-dorada-ref-f868-1",
+    "description": "Accesorio de joyería - HOMBRES",
+    "categoria": "HOMBRES",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p72_img_466.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "F868",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 27800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "ANILLO ECLIPSE HOMBRE REF:F293",
     "handle": "anillo-eclipse-hombre-ref-f293",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9069,7 +9408,6 @@
     "title": "CADENA VALK HOMBRE REF:F029",
     "handle": "cadena-valk-hombre-ref-f029",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9107,7 +9445,6 @@
     "title": "PULSERA VULCANO REF:F986",
     "handle": "pulsera-vulcano-ref-f986",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9145,7 +9482,6 @@
     "title": "CADENA DOBLE CRUZ PLATEADA REF: F966",
     "handle": "cadena-doble-cruz-plateada-ref-f966",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9183,7 +9519,6 @@
     "title": "CADENA CRUZ DORADA HOMBRE REF: F708",
     "handle": "cadena-cruz-dorada-hombre-ref-f708",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9221,7 +9556,6 @@
     "title": "PULSERA MAGNO DORADA REF: F109",
     "handle": "pulsera-magno-dorada-ref-f109",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9259,7 +9593,6 @@
     "title": "CADENA ARGUS PLATEADA REF: F050",
     "handle": "cadena-argus-plateada-ref-f050",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9297,7 +9630,6 @@
     "title": "CADENA CRUZ ÉBANO HOMBRE REF: F787",
     "handle": "cadena-cruz-bano-hombre-ref-f787",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9335,7 +9667,6 @@
     "title": "PULSERA HOMBRE BICOLOR REF:F389",
     "handle": "pulsera-hombre-bicolor-ref-f389",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9373,7 +9704,6 @@
     "title": "CADENA CRONOS PLATEADA REF: F745",
     "handle": "cadena-cronos-plateada-ref-f745",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9411,7 +9741,6 @@
     "title": "CADENA HEXA HOMBRE DORADO REF: F070",
     "handle": "cadena-hexa-hombre-dorado-ref-f070",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9449,7 +9778,6 @@
     "title": "CANDONGA A PRESIÓN PLATEADA HOMBRE REF: F725",
     "handle": "candonga-a-presi-n-plateada-hombre-ref-f725",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9487,7 +9815,6 @@
     "title": "CADENA NOX HOMBRE REF: F629",
     "handle": "cadena-nox-hombre-ref-f629",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9525,7 +9852,6 @@
     "title": "CADENA ECLIPSE HOMBRE REF: F1205",
     "handle": "cadena-eclipse-hombre-ref-f1205",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9563,7 +9889,6 @@
     "title": "ARETE CRUZ IMÁN DORADO REF: F326",
     "handle": "arete-cruz-im-n-dorado-ref-f326",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9601,7 +9926,6 @@
     "title": "TOPO IMÁN HOMBRE CIRCÓN NEGRO REF: F249",
     "handle": "topo-im-n-hombre-circ-n-negro-ref-f249",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9639,7 +9963,6 @@
     "title": "ARETE COLMILLO IMÁN NEGRO REF: F087",
     "handle": "arete-colmillo-im-n-negro-ref-f087",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9677,7 +10000,6 @@
     "title": "CADENA ÉBANO HOMBRE REF:F1105",
     "handle": "cadena-bano-hombre-ref-f1105",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9715,7 +10037,6 @@
     "title": "CADENA HOMBRE INFINITO PLATEADO REF: F1005",
     "handle": "cadena-hombre-infinito-plateado-ref-f1005",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9753,7 +10074,6 @@
     "title": "TOPO CIRCÓN PLATEADO HOMBRE REF:F469",
     "handle": "topo-circ-n-plateado-hombre-ref-f469",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9791,7 +10111,6 @@
     "title": "EAR CUFF HOMBRE DORADO REF: F766",
     "handle": "ear-cuff-hombre-dorado-ref-f766",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9829,7 +10148,6 @@
     "title": "TOPO DORADO CIRCÓN HOMBRE REF: F147",
     "handle": "topo-dorado-circ-n-hombre-ref-f147",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9867,7 +10185,6 @@
     "title": "CANDONGA A PRESIÓN CRUZ PLATEADA HOMBRE REF: F505",
     "handle": "candonga-a-presi-n-cruz-plateada-hombre-ref-f505",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9905,7 +10222,6 @@
     "title": "ARETE A PRESIÓN HOMBRE CRUZ NEGRA REF: F407",
     "handle": "arete-a-presi-n-hombre-cruz-negra-ref-f407",
     "description": "Accesorio de joyería - HOMBRES",
-    "status": "published",
     "categoria": "HOMBRES",
     "images": [
       {
@@ -9940,10 +10256,46 @@
     ]
   },
   {
+    "title": "JUEGO TRÉBOL ESMERALDA REF: G310",
+    "handle": "juego-tr-bol-esmeralda-ref-g310-1",
+    "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
+    "categoria": "JUEGOS DE ACCESORIOS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p79_img_766.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "G310",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 55000,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "JUEGO CORAZÓN MARINO REF: G271",
     "handle": "juego-coraz-n-marino-ref-g271",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -9981,7 +10333,6 @@
     "title": "JUEGO VIRGEN PLATEADO CIRCONES REF: G262",
     "handle": "juego-virgen-plateado-circones-ref-g262",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10019,7 +10370,6 @@
     "title": "JUEGO ESTRELLITA DE MAR REF: G191",
     "handle": "juego-estrellita-de-mar-ref-g191",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10057,7 +10407,6 @@
     "title": "JUEGO ASTRONAUTA PLATEADO REF: G151",
     "handle": "juego-astronauta-plateado-ref-g151",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10095,7 +10444,6 @@
     "title": "JUEGO IXCHEL DORADO REF: G1406",
     "handle": "juego-ixchel-dorado-ref-g1406",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10133,7 +10481,6 @@
     "title": "JUEGO FREYJA DORADO REF:G489",
     "handle": "juego-freyja-dorado-ref-g489",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10171,7 +10518,6 @@
     "title": "JUEGO CORAZÓN ESTRELLA PLATEADO REF: G112",
     "handle": "juego-coraz-n-estrella-plateado-ref-g112",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10209,7 +10555,6 @@
     "title": "JUEGO ESTRELLA TRIPLE DORADO REF:G369",
     "handle": "juego-estrella-triple-dorado-ref-g369",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10247,7 +10592,6 @@
     "title": "JUEGO TRIPLE OJO DORADO REF:G249",
     "handle": "juego-triple-ojo-dorado-ref-g249",
     "description": "Accesorio de joyería - JUEGOS DE ACCESORIOS",
-    "status": "published",
     "categoria": "JUEGOS DE ACCESORIOS",
     "images": [
       {
@@ -10285,7 +10629,6 @@
     "title": "PIERCING HOJA PLATEADA REF: H867",
     "handle": "piercing-hoja-plateada-ref-h867",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10323,7 +10666,6 @@
     "title": "PIERCING ROSA DORADA REF: H608",
     "handle": "piercing-rosa-dorada-ref-h608",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10361,7 +10703,6 @@
     "title": "PIERCING SOL PLATEADO REF: H767",
     "handle": "piercing-sol-plateado-ref-h767",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10399,7 +10740,6 @@
     "title": "PIERCING FLECHA DOBLE PUNTA PLATEADO REF: H448",
     "handle": "piercing-flecha-doble-punta-plateado-ref-h448",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10437,7 +10777,6 @@
     "title": "PIERCING BALIN NEGRO REF: H268",
     "handle": "piercing-balin-negro-ref-h268",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10475,7 +10814,6 @@
     "title": "PIERCING HOJA ORO ROSA REF: H108",
     "handle": "piercing-hoja-oro-rosa-ref-h108",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10513,7 +10851,6 @@
     "title": "PIERCING ROSA ORO ROSA REF: H288",
     "handle": "piercing-rosa-oro-rosa-ref-h288",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10551,7 +10888,6 @@
     "title": "PIERCING HOJA DORADO REF: H667",
     "handle": "piercing-hoja-dorado-ref-h667",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10589,7 +10925,6 @@
     "title": "PIERCING FLECHA DORADO REF: H1027",
     "handle": "piercing-flecha-dorado-ref-h1027",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10627,7 +10962,6 @@
     "title": "PIERCING ARGOLLA SERPIENTE PLATEADO REF: H030",
     "handle": "piercing-argolla-serpiente-plateado-ref-h030",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10665,7 +10999,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO EIRA PLATEADO REF: H729",
     "handle": "septum-magn-tico-falso-eira-plateado-ref-h729",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10703,7 +11036,6 @@
     "title": "PIERCING CORONA NEGRA REF: H489",
     "handle": "piercing-corona-negra-ref-h489",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10741,7 +11073,6 @@
     "title": "PIERCING CRUZ ARGOLLITA DORADO REF: H1168",
     "handle": "piercing-cruz-argollita-dorado-ref-h1168",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10779,7 +11110,6 @@
     "title": "PIERCING FLECHA PLATEADA REF: H129",
     "handle": "piercing-flecha-plateada-ref-h129",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10817,7 +11147,6 @@
     "title": "PIERCING ALA ORO ROSA REF:H069",
     "handle": "piercing-ala-oro-rosa-ref-h069",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10855,7 +11184,6 @@
     "title": "PIERCING IGUANA DORADO REF: H907",
     "handle": "piercing-iguana-dorado-ref-h907",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10893,7 +11221,6 @@
     "title": "PIERCING PLANETA DORADO REF: H1067",
     "handle": "piercing-planeta-dorado-ref-h1067",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10931,7 +11258,6 @@
     "title": "PIERCING CAMELIA PLATEADO REF: H847",
     "handle": "piercing-camelia-plateado-ref-h847",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -10969,7 +11295,6 @@
     "title": "PIERCING CRISTAL DORADO REF: H1127",
     "handle": "piercing-cristal-dorado-ref-h1127",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11007,7 +11332,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO NOA ORO ROSA REF: H887",
     "handle": "septum-magn-tico-falso-noa-oro-rosa-ref-h887",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11045,7 +11369,6 @@
     "title": "PIERCING TRIÁNGULO ATRAPASUEÑOS REF: H628",
     "handle": "piercing-tri-ngulo-atrapasue-os-ref-h628",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11083,7 +11406,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO NOA NEGRO REF: H547",
     "handle": "septum-magn-tico-falso-noa-negro-ref-h547",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11121,7 +11443,6 @@
     "title": "PIERCING CIRCONES DORADO REF: H827",
     "handle": "piercing-circones-dorado-ref-h827",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11159,7 +11480,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO NOA DORADO REF: H048",
     "handle": "septum-magn-tico-falso-noa-dorado-ref-h048",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11197,7 +11517,6 @@
     "title": "PIERCING NEGRO CIRCÓN BLANCO REF: H527",
     "handle": "piercing-negro-circ-n-blanco-ref-h527",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11235,7 +11554,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO EIRA ORO ROSA REF: H168",
     "handle": "septum-magn-tico-falso-eira-oro-rosa-ref-h168",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11273,7 +11591,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO NOA PLATEADO REF: H388",
     "handle": "septum-magn-tico-falso-noa-plateado-ref-h388",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11311,7 +11628,6 @@
     "title": "SEPTUM MAGNÉTICO FALSO NEGRO REF: H328",
     "handle": "septum-magn-tico-falso-negro-ref-h328",
     "description": "Accesorio de joyería - PIERCINGS",
-    "status": "published",
     "categoria": "PIERCINGS",
     "images": [
       {
@@ -11346,10 +11662,46 @@
     ]
   },
   {
+    "title": "PULSERA CORAZÓN LAZO REF: I569",
+    "handle": "pulsera-coraz-n-lazo-ref-i569-1",
+    "description": "Accesorio de joyería - PULSERAS",
+    "categoria": "PULSERAS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p89_img_1110.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "I569",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 25800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "PULSERA PERLA DORADA REF:I411",
     "handle": "pulsera-perla-dorada-ref-i411",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11384,10 +11736,46 @@
     ]
   },
   {
+    "title": "PULSERA ESENCIA DORADA REF:I355",
+    "handle": "pulsera-esencia-dorada-ref-i355-1",
+    "description": "Accesorio de joyería - PULSERAS",
+    "categoria": "PULSERAS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p89_img_1254.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "I355",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 12600,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "PULSERA AFRODITA DORADA REF:I172",
     "handle": "pulsera-afrodita-dorada-ref-i172",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11425,7 +11813,6 @@
     "title": "PULSERA ISADORA PLATEADA REF:I314",
     "handle": "pulsera-isadora-plateada-ref-i314",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11463,7 +11850,6 @@
     "title": "PULSERAS PAREJA MGNÉTICAS REF: I135",
     "handle": "pulseras-pareja-mgn-ticas-ref-i135",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11501,7 +11887,6 @@
     "title": "BRAZALETE CORAZÓN ESMERALDA REF: I114",
     "handle": "brazalete-coraz-n-esmeralda-ref-i114",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11539,7 +11924,6 @@
     "title": "PULSERA ESPLENDOR DORADA REF: I095",
     "handle": "pulsera-esplendor-dorada-ref-i095",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11577,7 +11961,6 @@
     "title": "PULSERA HELORA PLATEADA REF: I075",
     "handle": "pulsera-helora-plateada-ref-i075",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11615,7 +11998,6 @@
     "title": "PULSERA ARGOLLAS DORADA REF: I452",
     "handle": "pulsera-argollas-dorada-ref-i452",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11653,7 +12035,6 @@
     "title": "BRAZALETE CORAZÓN PÚRPURA REF: I432",
     "handle": "brazalete-coraz-n-p-rpura-ref-i432",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11691,7 +12072,6 @@
     "title": "PULSERA CORAZÓN ESPIGAS PLATEADA REF:I295",
     "handle": "pulsera-coraz-n-espigas-plateada-ref-i295",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11729,7 +12109,6 @@
     "title": "PULSERA RELICARIO CORAZÓN SECRETO REF: I232",
     "handle": "pulsera-relicario-coraz-n-secreto-ref-i232",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11767,7 +12146,6 @@
     "title": "PULSERA RELICARIO CORAZÓN PLATEADO REF: I191",
     "handle": "pulsera-relicario-coraz-n-plateado-ref-i191",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11805,7 +12183,6 @@
     "title": "PULSERA VICTORIA REF: I829",
     "handle": "pulsera-victoria-ref-i829",
     "description": "Accesorio de joyería - PULSERAS",
-    "status": "published",
     "categoria": "PULSERAS",
     "images": [
       {
@@ -11843,7 +12220,6 @@
     "title": "SET ARETES GALA DORADOS REF: K650",
     "handle": "set-aretes-gala-dorados-ref-k650",
     "description": "Accesorio de joyería - SET DE ARETES",
-    "status": "published",
     "categoria": "SET DE ARETES",
     "images": [
       {
@@ -11878,10 +12254,46 @@
     ]
   },
   {
+    "title": "SET X 3 ANILLOS ONDINA DORADOS REF: J068",
+    "handle": "set-x-3-anillos-ondina-dorados-ref-j068-1",
+    "description": "Accesorio de joyería - SETS DE ANILLOS",
+    "categoria": "SETS DE ANILLOS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p95_img_866.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "J068",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 34600,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "SET X 3 ANILLOS CRISTEL DORADOS REF: J130",
     "handle": "set-x-3-anillos-cristel-dorados-ref-j130",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -11919,7 +12331,6 @@
     "title": "SETS X 3 ANILLOS LUCÍA DORADOS REF: J070",
     "handle": "sets-x-3-anillos-luc-a-dorados-ref-j070",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -11957,7 +12368,6 @@
     "title": "SET X 2 ANILLOS ESPIGA PERLA ORO ROSA REF: J329",
     "handle": "set-x-2-anillos-espiga-perla-oro-rosa-ref-j329",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -11995,7 +12405,6 @@
     "title": "SET X 4 ANILLOS BALIN ONDAS DORADOS REF: J309",
     "handle": "set-x-4-anillos-balin-ondas-dorados-ref-j309",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12033,7 +12442,6 @@
     "title": "SET X 3 ANILLOS ESTRELLITAS ORO ROSA REF: J209",
     "handle": "set-x-3-anillos-estrellitas-oro-rosa-ref-j209",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12071,7 +12479,6 @@
     "title": "SET X 3 ANILLOS SELENA PLATEADOS REF: J249",
     "handle": "set-x-3-anillos-selena-plateados-ref-j249",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12109,7 +12516,6 @@
     "title": "SET X 4 ANILLOS BALIN ONDAS PLATEADOS REF: J089",
     "handle": "set-x-4-anillos-balin-ondas-plateados-ref-j089",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12143,7 +12549,6 @@
     "title": "Accesorios",
     "handle": "accesorios-1",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12177,7 +12582,6 @@
     "title": "SET X 3 ANILLOS AMANDA REF: J689",
     "handle": "set-x-3-anillos-amanda-ref-j689",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12215,7 +12619,6 @@
     "title": "SET X 4 ANILLOS MAGIA ROSA REF: J669",
     "handle": "set-x-4-anillos-magia-rosa-ref-j669",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12253,7 +12656,6 @@
     "title": "SET X 3 ANILLOS JARDÍN PLATEADOS REF: J649",
     "handle": "set-x-3-anillos-jard-n-plateados-ref-j649",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12291,7 +12693,6 @@
     "title": "SET X 5 ANILLOS AZUL MÁGICO REF:J629",
     "handle": "set-x-5-anillos-azul-m-gico-ref-j629",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12329,7 +12730,6 @@
     "title": "SET X 4 ANILLOS MARIPOSAS ORO ROSA REF: J589",
     "handle": "set-x-4-anillos-mariposas-oro-rosa-ref-j589",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12367,7 +12767,6 @@
     "title": "SET X 4 ANILLOS ROMA REF: J271",
     "handle": "set-x-4-anillos-roma-ref-j271",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12401,7 +12800,6 @@
     "title": "SET X 3 ANILLOS CHARLOTTE DORADOS REF: J549",
     "handle": "set-x-3-anillos-charlotte-dorados-ref-j549",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12435,7 +12833,6 @@
     "title": "Accesorios",
     "handle": "accesorios-2",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12469,7 +12866,6 @@
     "title": "SET X 3 ANILLOS MARIPOSA DORADOS REF: J609",
     "handle": "set-x-3-anillos-mariposa-dorados-ref-j609",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12507,7 +12903,6 @@
     "title": "SET X 3 ANILLOS AFRODITA PLATEADOS REF: J529",
     "handle": "set-x-3-anillos-afrodita-plateados-ref-j529",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12545,7 +12940,6 @@
     "title": "SET X 4 ANILLOS AÍDA DORADOS REF: J509",
     "handle": "set-x-4-anillos-a-da-dorados-ref-j509",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12583,7 +12977,6 @@
     "title": "SET X 3 ANILLOS RAVENNA REF: J091",
     "handle": "set-x-3-anillos-ravenna-ref-j091",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12621,7 +13014,6 @@
     "title": "SET X4 ANILLOS DAFNE REF:J489",
     "handle": "set-x4-anillos-dafne-ref-j489",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12659,7 +13051,6 @@
     "title": "SET X 3 ANILLOS SERPIENTE DORADOS REF:J450",
     "handle": "set-x-3-anillos-serpiente-dorados-ref-j450",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12697,7 +13088,6 @@
     "title": "SET X 4 ANILLOS ROMA ORO ROSA REF:J469",
     "handle": "set-x-4-anillos-roma-oro-rosa-ref-j469",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12731,7 +13121,6 @@
     "title": "Accesorios",
     "handle": "accesorios-3",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [],
     "options": [
@@ -12765,7 +13154,6 @@
     "title": "SET X 3 ANILLOS EMMA ORO ROSA REF: J370",
     "handle": "set-x-3-anillos-emma-oro-rosa-ref-j370",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12803,7 +13191,6 @@
     "title": "SET X 3 ANILLOS ANGEL DORADOS REF: J390",
     "handle": "set-x-3-anillos-angel-dorados-ref-j390",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12841,7 +13228,6 @@
     "title": "SET X 3 ANILLOS CHARLOTTE PLATEADOS REF: J290",
     "handle": "set-x-3-anillos-charlotte-plateados-ref-j290",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12879,7 +13265,6 @@
     "title": "SET X 3 ANILLOS ROSALÍA REF:J150",
     "handle": "set-x-3-anillos-rosal-a-ref-j150",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12917,7 +13302,6 @@
     "title": "SET X 4 ANILLOS MARIPOSAS DORADOS REF:J111",
     "handle": "set-x-4-anillos-mariposas-dorados-ref-j111",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12955,7 +13339,6 @@
     "title": "SET X 3 ANILLOS SERPIENTE PLATEADOS REF:J170",
     "handle": "set-x-3-anillos-serpiente-plateados-ref-j170",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -12993,7 +13376,6 @@
     "title": "SET X 3 ANILLOS MURIEL DORADOS REF: J230",
     "handle": "set-x-3-anillos-muriel-dorados-ref-j230",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -13031,7 +13413,6 @@
     "title": "SET X 3 ANILLOS VENUS DORADOS REF: J409",
     "handle": "set-x-3-anillos-venus-dorados-ref-j409",
     "description": "Accesorio de joyería - SETS DE ANILLOS",
-    "status": "published",
     "categoria": "SETS DE ANILLOS",
     "images": [
       {
@@ -13069,7 +13450,6 @@
     "title": "SET X 3 PARES TOPITOS AZALEA REF:K630",
     "handle": "set-x-3-pares-topitos-azalea-ref-k630",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13107,7 +13487,6 @@
     "title": "SET ARETES MARIPOSAS BALINES REF:K611",
     "handle": "set-aretes-mariposas-balines-ref-k611",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13145,7 +13524,6 @@
     "title": "SET X 3 PARES TOPITOS RAYOS MARIPOSAS PLATEADOS REF:K571",
     "handle": "set-x-3-pares-topitos-rayos-mariposas-plateados-ref-k571",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13183,7 +13561,6 @@
     "title": "SET ARETES DELIRIO REF:K591",
     "handle": "set-aretes-delirio-ref-k591",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13221,7 +13598,6 @@
     "title": "SET ARETES ALAS DE MARIPOSA REF: K214",
     "handle": "set-aretes-alas-de-mariposa-ref-k214",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13259,7 +13635,6 @@
     "title": "SET X 3 TOPITOS HORTENSIA REF: K153",
     "handle": "set-x-3-topitos-hortensia-ref-k153",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13297,7 +13672,6 @@
     "title": "SET X 3 PARES CANDONGAS HELIA REF: K056",
     "handle": "set-x-3-pares-candongas-helia-ref-k056",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13335,7 +13709,6 @@
     "title": "SET X 3 PARES TOPITOS LUNA ESTRELLA REF: K047",
     "handle": "set-x-3-pares-topitos-luna-estrella-ref-k047",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13373,7 +13746,6 @@
     "title": "SET ARETES CRUCES CANDONGAS REF:K511",
     "handle": "set-aretes-cruces-candongas-ref-k511",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13411,7 +13783,6 @@
     "title": "SET ARETES CELESTIA REF: K433",
     "handle": "set-aretes-celestia-ref-k433",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13449,7 +13820,6 @@
     "title": "SET X 3 PARES ARETES ESTRELLAS DORADOS REF: K294",
     "handle": "set-x-3-pares-aretes-estrellas-dorados-ref-k294",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13487,7 +13857,6 @@
     "title": "SET X 3 TOPITOS MOÑOS DORADOS REF:K027",
     "handle": "set-x-3-topitos-mo-os-dorados-ref-k027",
     "description": "Accesorio de joyería - SETS DE ARETES",
-    "status": "published",
     "categoria": "SETS DE ARETES",
     "images": [
       {
@@ -13522,10 +13891,46 @@
     ]
   },
   {
+    "title": "TOBILLERA CORAZONES CIRCONES REF: M415",
+    "handle": "tobillera-corazones-circones-ref-m415-1",
+    "description": "Accesorio de joyería - TOBILLERAS",
+    "categoria": "TOBILLERAS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p108_img_510.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "M415",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 35800,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "TOBILLERA ESTRELLITA DE MAR REF: M395",
     "handle": "tobillera-estrellita-de-mar-ref-m395",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13563,7 +13968,6 @@
     "title": "TOBILLERA CORAZÓN PLATEADO REF: M238",
     "handle": "tobillera-coraz-n-plateado-ref-m238",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13601,7 +14005,6 @@
     "title": "TOBILLERA ESTRELLAS DORADA REF: M375",
     "handle": "tobillera-estrellas-dorada-ref-m375",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13639,7 +14042,6 @@
     "title": "TOBILLERA OCEANA REF: M176",
     "handle": "tobillera-oceana-ref-m176",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13677,7 +14079,6 @@
     "title": "TOBILLERA SUEÑO AZUL REF: M138",
     "handle": "tobillera-sue-o-azul-ref-m138",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13715,7 +14116,6 @@
     "title": "TOBILLERA OJO CRISTALES REF: M354",
     "handle": "tobillera-ojo-cristales-ref-m354",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13753,7 +14153,6 @@
     "title": "TOBILLERA CRUZ PLATEADA REF:M336",
     "handle": "tobillera-cruz-plateada-ref-m336",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13791,7 +14190,6 @@
     "title": "TOBILLERA ÓCEANO DORADA REF: M214",
     "handle": "tobillera-ceano-dorada-ref-m214",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13829,7 +14227,6 @@
     "title": "TOBILLERA CONCHA ESTRELLA REF: M256",
     "handle": "tobillera-concha-estrella-ref-m256",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13867,7 +14264,6 @@
     "title": "TOBILLERA DOBLE CRUZ REF:M196",
     "handle": "tobillera-doble-cruz-ref-m196",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13905,7 +14301,6 @@
     "title": "TOBILLERA HOJAS PLATEADA REF: M117",
     "handle": "tobillera-hojas-plateada-ref-m117",
     "description": "Accesorio de joyería - TOBILLERAS",
-    "status": "published",
     "categoria": "TOBILLERAS",
     "images": [
       {
@@ -13940,10 +14335,83 @@
     ]
   },
   {
+    "title": "TOPITOS SEGURIDAD LATIDO REF: L1635",
+    "handle": "topitos-seguridad-latido-ref-l1635-1",
+    "description": "Accesorio de joyería - TOPITOS",
+    "categoria": "TOPITOS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p111_img_644.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "L1635",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 13600,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
+    "title": "TOPOS ETÉREA REF: L1613",
+    "handle": "topos-et-rea-ref-l1613-1",
+    "description": "Accesorio de joyería - TOPITOS",
+    "categoria": "TOPITOS",
+    "images": [
+      {
+        "url": "http://localhost:9000/static/product-images/p111_img_910.jpeg"
+      }
+    ],
+    "options": [
+      {
+        "title": "Default",
+        "values": [
+          "One Size"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "title": "One Size",
+        "sku": "L1613",
+        "options": {
+          "Default": "One Size"
+        },
+        "prices": [
+          {
+            "amount": 17000,
+            "currency_code": "cop"
+          }
+        ],
+        "manage_inventory": true,
+        "allow_backorder": false,
+        "inventory_quantity": 100
+      }
+    ]
+  },
+  {
     "title": "TOPITOS SEGURIDAD MOÑOS REF: L1654",
     "handle": "topitos-seguridad-mo-os-ref-l1654",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -13981,7 +14449,6 @@
     "title": "TOPITOS GATO RATÓN PLATEADOS REF:L1573",
     "handle": "topitos-gato-rat-n-plateados-ref-l1573",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14019,7 +14486,6 @@
     "title": "TOPITOS HAPPY FACE REF:L1555",
     "handle": "topitos-happy-face-ref-l1555",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14057,7 +14523,6 @@
     "title": "TOPITOS CORAZONES CRISTALES REF:L1515",
     "handle": "topitos-corazones-cristales-ref-l1515",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14095,7 +14560,6 @@
     "title": "TOPITOS FLORES PERLA PLATEADOS REF:L1495",
     "handle": "topitos-flores-perla-plateados-ref-l1495",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14133,7 +14597,6 @@
     "title": "TOPITOS RELIQUIAS DORADOS REF:L1534",
     "handle": "topitos-reliquias-dorados-ref-l1534",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14171,7 +14634,6 @@
     "title": "TOPITOS SEGURIDAD LUNAS CIRCONES REF: L1454",
     "handle": "topitos-seguridad-lunas-circones-ref-l1454",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14209,7 +14671,6 @@
     "title": "TOPOS PERLA MICKEY REF: L1434",
     "handle": "topos-perla-mickey-ref-l1434",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14247,7 +14708,6 @@
     "title": "TOPITOS CRUCES CIRCONES REF: L1475",
     "handle": "topitos-cruces-circones-ref-l1475",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14285,7 +14745,6 @@
     "title": "TOPITOS MAPAMUNDI DORADOS REF: L1354",
     "handle": "topitos-mapamundi-dorados-ref-l1354",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14323,7 +14782,6 @@
     "title": "TOPITOS SEGURIDAD CRUCES DORADO REF: L1314",
     "handle": "topitos-seguridad-cruces-dorado-ref-l1314",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14361,7 +14819,6 @@
     "title": "TOPITOS PÁJARITOS PLATEADOS REF: L1394",
     "handle": "topitos-p-jaritos-plateados-ref-l1394",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14399,7 +14856,6 @@
     "title": "TOPITOS MACONDO DORADOS REF: L1255",
     "handle": "topitos-macondo-dorados-ref-l1255",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14437,7 +14893,6 @@
     "title": "TOPITOS AQUARIA REF: L1235",
     "handle": "topitos-aquaria-ref-l1235",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14475,7 +14930,6 @@
     "title": "TOPITOS FLORENCIA ROSA REF: L1230",
     "handle": "topitos-florencia-rosa-ref-l1230",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14513,7 +14967,6 @@
     "title": "TOPITOS MARIPOSAS DORADOS REF: L458",
     "handle": "topitos-mariposas-dorados-ref-l458",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14551,7 +15004,6 @@
     "title": "TOPITOS TRES ESTRELLAS PLATEADOS REF: L1174",
     "handle": "topitos-tres-estrellas-plateados-ref-l1174",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14589,7 +15041,6 @@
     "title": "TOPITOS PERRO CORAZÓN DORADOS REF: L297",
     "handle": "topitos-perro-coraz-n-dorados-ref-l297",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14627,7 +15078,6 @@
     "title": "TOPITOS HUELLITAS PLATEADOS REF: L236",
     "handle": "topitos-huellitas-plateados-ref-l236",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14665,7 +15115,6 @@
     "title": "TOPITOS SERPIENTES DORADOS REF: L217",
     "handle": "topitos-serpientes-dorados-ref-l217",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14703,7 +15152,6 @@
     "title": "TOPITOS HUELLA CORAZÓN DORADOS REF: L197",
     "handle": "topitos-huella-coraz-n-dorados-ref-l197",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14741,7 +15189,6 @@
     "title": "TOPITOS PERRO CORAZÓN PLATEADOS REF: L180",
     "handle": "topitos-perro-coraz-n-plateados-ref-l180",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14779,7 +15226,6 @@
     "title": "TOPITOS MARIPOSAS PLATEADOS REF: L089",
     "handle": "topitos-mariposas-plateados-ref-l089",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14817,7 +15263,6 @@
     "title": "TOPITOS CORAZÓN ELECTRO DORADOS REF: L078",
     "handle": "topitos-coraz-n-electro-dorados-ref-l078",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14855,7 +15300,6 @@
     "title": "TOPITOS ASTRONAUTA PLANETA REF:L717",
     "handle": "topitos-astronauta-planeta-ref-l717",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14893,7 +15337,6 @@
     "title": "TOPITOS SEGURIDAD PERLITAS REF:L975",
     "handle": "topitos-seguridad-perlitas-ref-l975",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14931,7 +15374,6 @@
     "title": "TOPITOS LUNA UNICORNIO DORADOS REF:L755",
     "handle": "topitos-luna-unicornio-dorados-ref-l755",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -14969,7 +15411,6 @@
     "title": "TOPITOS ELECTRO HUELLA DORADOS REF: L036",
     "handle": "topitos-electro-huella-dorados-ref-l036",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15007,7 +15448,6 @@
     "title": "TOPITOS TRES MARIPOSAS PLATEADOS REF: L936",
     "handle": "topitos-tres-mariposas-plateados-ref-l936",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15045,7 +15485,6 @@
     "title": "TOPOS ROSELÍ DORADOS REF: L355",
     "handle": "topos-rosel-dorados-ref-l355",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15083,7 +15522,6 @@
     "title": "TOPITOS FONENDOSCOPIO DORADOS REF: L876",
     "handle": "topitos-fonendoscopio-dorados-ref-l876",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15121,7 +15559,6 @@
     "title": "TOPITOS CONCHAS DORADOS REF: L796",
     "handle": "topitos-conchas-dorados-ref-l796",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15159,7 +15596,6 @@
     "title": "TOPITOS MARIPOSAS MINI DORADOS REF: L769",
     "handle": "topitos-mariposas-mini-dorados-ref-l769",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15197,7 +15633,6 @@
     "title": "TOPITOS CONCHAS DORADOS REF: L893",
     "handle": "topitos-conchas-dorados-ref-l893",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15235,7 +15670,6 @@
     "title": "TOPITOS LUNA TRES ESTRELLAS DORADOS REF: L737",
     "handle": "topitos-luna-tres-estrellas-dorados-ref-l737",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15273,7 +15707,6 @@
     "title": "TOPITOS ESTRELLITAS PLATEADOS REF: L657",
     "handle": "topitos-estrellitas-plateados-ref-l657",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15311,7 +15744,6 @@
     "title": "TOPITOS TRES CORAZONES DORADOS REF: L557",
     "handle": "topitos-tres-corazones-dorados-ref-l557",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15349,7 +15781,6 @@
     "title": "TOPITOS LUNA TRES ESTRELLAS PLATEADOS REF: L516",
     "handle": "topitos-luna-tres-estrellas-plateados-ref-l516",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15387,7 +15818,6 @@
     "title": "TOPITOS CRUCES DORADOS REF: L495",
     "handle": "topitos-cruces-dorados-ref-l495",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15425,7 +15855,6 @@
     "title": "TOPITOS SEGURIDAD MARIPOSAS COLORES REF: L677",
     "handle": "topitos-seguridad-mariposas-colores-ref-l677",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15463,7 +15892,6 @@
     "title": "TOPITOS CONSTELACIÓN DORADOS REF:L158",
     "handle": "topitos-constelaci-n-dorados-ref-l158",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15501,7 +15929,6 @@
     "title": "TOPITOS SEGURIDAD LEONES REF: L475",
     "handle": "topitos-seguridad-leones-ref-l475",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15539,7 +15966,6 @@
     "title": "TOPITOS CORAZONES PLATEADOS REF: L058",
     "handle": "topitos-corazones-plateados-ref-l058",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15577,7 +16003,6 @@
     "title": "TOPITOS CALAVERAS DORADOS REF: L012",
     "handle": "topitos-calaveras-dorados-ref-l012",
     "description": "Accesorio de joyería - TOPITOS",
-    "status": "published",
     "categoria": "TOPITOS",
     "images": [
       {
@@ -15611,4 +16036,4 @@
       }
     ]
   }
-]
+];
